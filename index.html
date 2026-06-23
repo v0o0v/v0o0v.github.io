@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하루퀴즈 — 매일 한 판, 상식과 두뇌를 깨우는 퀴즈</title>
+<meta name="description" content="하루퀴즈는 매일 새로운 상식 퀴즈와 24종 두뇌 미니게임, 랭킹, 두뇌 원정, 방 꾸미기를 즐기는 무료 안드로이드 퀴즈 앱입니다.">
+<link rel="icon" href="assets/haruquiz-icon.png">
+<style>
+  :root{ --bg:#12152F; --bg2:#1a1f44; --card:#1c2150; --gold:#ffb846; --ink:#eef1ff; --muted:#9aa3c7; --line:#2a2f5e; }
+  *{box-sizing:border-box}
+  body{margin:0;background:linear-gradient(180deg,#0e1126,var(--bg) 40%);color:var(--ink);
+       font-family:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;line-height:1.6}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  header{text-align:center;padding:64px 20px 40px}
+  header img{width:128px;height:128px;border-radius:28px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+  h1{font-size:40px;margin:20px 0 6px;letter-spacing:-1px}
+  .tag{color:var(--gold);font-size:18px;margin:0 0 18px}
+  .badge{display:inline-block;background:rgba(255,184,70,.14);color:var(--gold);
+         border:1px solid rgba(255,184,70,.4);border-radius:999px;padding:7px 16px;font-size:14px}
+  h2{font-size:20px;margin:48px 0 16px;border-left:4px solid var(--gold);padding-left:12px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+  .card .ic{font-size:24px} .card h3{margin:8px 0 4px;font-size:17px} .card p{margin:0;color:var(--muted);font-size:14px}
+  .info{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 24px}
+  .info dl{display:grid;grid-template-columns:120px 1fr;gap:8px 16px;margin:0}
+  .info dt{color:var(--muted)} .info dd{margin:0}
+  .info a{color:var(--gold);text-decoration:none} .info a:hover{text-decoration:underline}
+  .links{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px}
+  .links a{color:var(--gold);text-decoration:none;border:1px solid rgba(255,184,70,.4);
+           border-radius:10px;padding:9px 16px;font-size:14px}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:48px 20px 56px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img src="assets/haruquiz-icon.png" alt="하루퀴즈 아이콘">
+    <h1>하루퀴즈</h1>
+    <p class="tag">매일 한 판, 상식과 두뇌를 깨우는 퀴즈</p>
+    <span class="badge">📱 Google Play 출시 예정</span>
+  </header>
+
+  <h2>주요 기능</h2>
+  <div class="grid">
+    <div class="card"><div class="ic">📚</div><h3>오늘의 상식 퀴즈</h3><p>매일 새로 출제되는 8개 분야 상식 퀴즈와 전국 랭킹.</p></div>
+    <div class="card"><div class="ic">🧠</div><h3>두뇌 미니게임 24종</h3><p>스도쿠·네모로직·사천성·소코반 등으로 6가지 두뇌 능력 단련.</p></div>
+    <div class="card"><div class="ic">🏆</div><h3>퀴즈왕 랭킹</h3><p>일간·주간 랭킹과 퀴즈왕 칭호·메달.</p></div>
+    <div class="card"><div class="ic">🗺️</div><h3>두뇌 원정</h3><p>매월 새로 열리는 미로형 월드맵 탐험.</p></div>
+    <div class="card"><div class="ic">🏠</div><h3>방 꾸미기</h3><p>퀴즈로 모은 별로 나만의 방을 꾸미고 친구와 교류.</p></div>
+    <div class="card"><div class="ic">🕹️</div><h3>오락실</h3><p>24종 미니게임을 자유롭게 즐기는 공간.</p></div>
+  </div>
+
+  <h2>운영 정보 · 문의</h2>
+  <div class="info">
+    <dl>
+      <dt>서비스명</dt><dd>하루퀴즈 (HaruQuiz)</dd>
+      <dt>대표</dt><dd>김민석</dd>
+      <dt>문의 이메일</dt><dd><a href="mailto:haruquizcenter@gmail.com">haruquizcenter@gmail.com</a></dd>
+      <dt>플랫폼</dt><dd>Android (Google Play)</dd>
+    </dl>
+    <div class="links">
+      <a href="https://v0o0v.github.io/haruquiz-docs/pipa-policy.html">개인정보처리방침</a>
+      <a href="https://v0o0v.github.io/haruquiz-docs/terms.html">이용약관</a>
+    </div>
+  </div>
+
+  <footer>© 2026 하루퀴즈 (HaruQuiz). All rights reserved.</footer>
+
+</div>
+</body>
+</html>
